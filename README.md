@@ -226,7 +226,7 @@ GitHub: https://github.com/tusharbhendarkar30
 ---
 
 *This project is developed for hands-on learning and demonstration of AWS and DevOps practices. AWS resources and configurations may be modified or removed after testing.*
-
+The original three-tier web application source code was obtained from a publicly available GitHub repository and used as the application base for this project.
 
 
 
